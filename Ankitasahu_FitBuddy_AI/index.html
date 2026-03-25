@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FitBuddy AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🏋️ FitBuddy AI</h1>
+  <p>Your Personal AI Fitness Trainer</p>
+
+  <input type="number" id="age" placeholder="Age">
+  <input type="number" id="weight" placeholder="Weight (kg)">
+  <input type="number" id="height" placeholder="Height (cm)">
+
+  <select id="goal">
+    <option>Muscle Gain</option>
+    <option>Fat Loss</option>
+    <option>Maintenance</option>
+  </select>
+
+  <button onclick="alert('clicked')">Generate Plan</button>
+
+  <h2>📋 Your Plan:</h2>
+  <pre id="output">Your AI plan will appear here...</pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
